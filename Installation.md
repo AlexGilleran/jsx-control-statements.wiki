@@ -9,19 +9,19 @@ How to use the plugin depends on how you configure Babel:
 #### Node Require Hook
 ```
 require("babel/register")({
-  plugins: ["jsx-control-statements/babel"]
+  plugins: ["jsx-control-statements"]
 });
 ```
 
 #### CLI
 ```
-babel --plugins jsx-control-statements/babel script.js
+babel --plugins jsx-control-statements script.js
 ```
 
 #### .babelrc
 ```
 {
-  "plugins": ["jsx-control-statements/babel"]
+  "plugins": ["jsx-control-statements"]
 }
 ```
 
@@ -31,7 +31,7 @@ browserify({
   // etc etc
   transform: [
     babelify.configure({
-      plugins: ["jsx-control-statements/babel"]
+      plugins: ["jsx-control-statements"]
     })
   ]
 });
