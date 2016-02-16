@@ -37,5 +37,8 @@ browserify({
 });
 ```
 
-
-loaders: ['react-hot', 'babel?{"plugins":["jsx-control-statements/babel"]}']
+#### Webpack
+Using `babel-loader`.
+```
+loaders: ['babel?{"plugins":["jsx-control-statements/babel"]}']
+```
