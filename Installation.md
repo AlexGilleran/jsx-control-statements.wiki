@@ -36,3 +36,6 @@ browserify({
   ]
 });
 ```
+
+
+loaders: ['react-hot', 'babel?{"plugins":["jsx-control-statements/babel"]}']
