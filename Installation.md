@@ -40,5 +40,5 @@ browserify({
 #### Webpack
 Using `babel-loader`.
 ```
-loaders: ['babel?{"plugins":["jsx-control-statements/babel"]}']
+loader: "babel?plugins=jsx-control-statements/babel"
 ```
